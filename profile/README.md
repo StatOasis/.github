@@ -4,14 +4,12 @@ Calm, evidence-based algorithmic trading research and education. Founded by **Al
 June 2018.
 
 StatOasis turns serious traders from unstructured confidence into structured conviction:
-research, build, test, combine, deploy. Every study is published free, with the data and the
-method behind it — including the studies that failed. Two examples:
+research, build, test, combine, deploy. Every study is published free, with the data source, the
+date range and the method stated — including the studies that failed.
 
-- **0 of 648** ICT backtests beat buy-and-hold.
-- **0 of 2,068** optimised strategies beat buy-and-hold out-of-sample.
-
-A result that costs the same work as a positive one and says considerably more about how markets
-behave is worth publishing, and most of the industry doesn't.
+That last part is the whole discipline. A negative result costs the same work as a positive one
+and usually says more about how markets actually behave; it just doesn't flatter anybody, so most
+of the industry never publishes one.
 
 ### What StatOasis runs
 
